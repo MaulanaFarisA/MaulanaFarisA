@@ -4,10 +4,10 @@
 
 <div align="center">
 
-### I build web products end to end — then try to break them.
+### I build web apps for small teams and local organisations.
 
-Computer Science at **Universitas Gadjah Mada**. Bakti BCA 2026 awardee, 700 students across 20 universities.
-Currently rebuilding a regency tourism platform with a six-person team.
+Computer Science at **Universitas Gadjah Mada**. Bakti BCA 2026 scholar, one of 700 students from 20 universities.
+Right now I intern at Kominfo Kulon Progo and Dinas Pariwisata Kulon Progo, leading a six-person team rebuilding the regency tourism site.
 
 <a href="https://maulana.app"><img src="https://img.shields.io/badge/portfolio-maulana.app-F59E0B?style=flat-square&labelColor=0C0D0E" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/maulanafaris"><img src="https://img.shields.io/badge/linkedin-maulanafaris-06B6D4?style=flat-square&labelColor=0C0D0E" alt="LinkedIn" /></a>
@@ -23,32 +23,33 @@ Currently rebuilding a regency tourism platform with a six-person team.
   <img src="./assets/deck.png" width="704" alt="Five cards: Work, Play, Stack, About, Contact" />
 </div>
 
-My portfolio opens with a hand of five cards. Not a menu — a deal.
-Same person, five ways to read.
+My portfolio opens with five cards. A plain list of links felt boring, so every route gets a card instead. All five are real pages.
 
-| Card | What it shows | Route |
+| Card | What it is | Route |
 | :--- | :--- | :--- |
-| **Work** | Four shipped projects, from a tofu-SME bookkeeping PWA to a national competition platform | [`/work`](https://maulana.app/work) |
-| **Play** | A 14-card collectible deck — the parts of the journey that never fit on a CV | [`/play`](https://maulana.app/play) |
-| **Stack** | 16 tools, honestly scored. Not everything is a 10 | [`/stack`](https://maulana.app/stack) |
-| **About** | The long version, including the parts I got wrong | [`/about`](https://maulana.app/about) |
-| **Contact** | One email address. No forms, no funnels | [`/contact`](https://maulana.app/contact) |
+| **Work** | Four projects I shipped, including a bookkeeping app for a tofu shop | [`/work`](https://maulana.app/work) |
+| **Play** | 14 cards about the last two years, the stuff a CV leaves out | [`/play`](https://maulana.app/play) |
+| **Stack** | 16 tools with ratings. Some of them I am still bad at | [`/stack`](https://maulana.app/stack) |
+| **About** | The longer story, including what I got wrong | [`/about`](https://maulana.app/about) |
+| **Contact** | Email me. There is no form | [`/contact`](https://maulana.app/contact) |
 
 ## What I actually do
 
-- **Frontend that holds up** — responsive geometry, keyboard focus, reduced-motion, no component library.
-- **Things that ship** — production platforms for a faculty event, a national competition, and a regency tourism office.
-- **Security-minded** — co-authored two cybersecurity training modules (58 pages) for IndoCEISS.
+I work mostly on the frontend, but usually end up doing the whole thing: layout, state, copy, and deployment.
+
+Most of it runs in production. A faculty appreciation site, a national competition platform, and a tourism site for Kulon Progo regency.
+
+I also co-wrote two cybersecurity training modules for IndoCEISS, 58 pages total.
 
 ## Selected work
 
 | Project | What it is | Year |
 | :--- | :--- | :--- |
-| **[APECX 2026 Web Platform](https://maulana.app/work/apecx-2026)** | Core sections of a national competition platform — about, navbar, sponsor CTA, archive gallery | 2026 |
-| **[MALPRES 2025 Web Platform](https://maulana.app/work/malpres-2025)** | Rundown and gallery pages for FMIPA UGM's faculty appreciation night, live through voting week | 2025 |
-| **[Buku Tahu](https://maulana.app/work/buku-tahu)** | A bookkeeping PWA for tofu SMEs in Yogyakarta — income, expenses, receivables | 2025 |
+| **[APECX 2026](https://maulana.app/work/apecx-2026)** | About, navbar, sponsor section, and archive gallery for a national competition platform | 2026 |
+| **[MALPRES 2025](https://maulana.app/work/malpres-2025)** | Rundown and gallery pages for FMIPA UGM faculty night, used through voting week | 2025 |
+| **[Buku Tahu](https://maulana.app/work/buku-tahu)** | Bookkeeping app for tofu SMEs in Yogyakarta: income, expenses, receivables | 2025 |
 
-## The stack
+## Stack
 
 ![Next.js](https://img.shields.io/badge/Next.js_15-0C0D0E?style=flat-square&logo=nextdotjs&logoColor=F2F4F7)
 ![React](https://img.shields.io/badge/React_19-0C0D0E?style=flat-square&logo=react&logoColor=06B6D4)
